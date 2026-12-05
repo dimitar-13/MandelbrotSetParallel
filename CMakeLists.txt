@@ -13,5 +13,11 @@ if (CMAKE_VERSION VERSION_GREATER 3.12)
 endif()
 
 add_subdirectory("src/generators")
+add_subdirectory("src/structs")
+add_subdirectory("src/constants")
+
+target_include_directories(${PROJECT_NAME} PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/src
+)
 
 target_link_libraries(${PROJECT_NAME} PRIVATE OpenMP::OpenMP_CXX)
