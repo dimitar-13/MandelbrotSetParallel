@@ -1,25 +1,26 @@
 #pragma once
-#include "structs/Interval.h"
+#include "structs/ComplexRegion.h"
 #include "structs/ImaginaryNumber.h"
 #include "structs/Size2D.h"
 #include "constants/TestbenchConstants.h"
 #include <iostream>
+#include <fstream>
 
 class Generator
 {
 public:
-    Generator(Interval x_interval, Interval y_interval, Size2D image_size) :
-        m_XInterval(x_interval), m_YInterval(y_interval), m_ImageSize(image_size)
+    Generator(ComplexRegion region, Size2D image_size) :
+        m_region(region), m_ImageSize(image_size)
     {
         double imageSize_x = image_size.width - 1;
         double imageSize_y = image_size.height - 1;
-        x_offset = (m_XInterval.end - m_XInterval.start) / imageSize_x;
-        y_offset = (m_YInterval.end - m_YInterval.start) / imageSize_y;
+        x_offset = (m_region.end_X - m_region.start_X) / imageSize_x;
+        y_offset = (m_region.end_Y - m_region.start_Y) / imageSize_y;
     }
 
     virtual void generate() = 0;
 
-    float GetPixelIterationCount(ImaginaryNumber point)
+    int GetPixelIterationCount(ImaginaryNumber point)
     {
         ImaginaryNumber z = ImaginaryNumber(0.0f, 0.0f);
         float z_length = 0.0f;
@@ -33,9 +34,10 @@ public:
         return iterations;
     }
 
+    virtual void appendResultsToString(std::fstream& outputFile) = 0;
+
 public:
-    Interval m_XInterval;
-    Interval m_YInterval;
+    ComplexRegion m_region;
     Size2D m_ImageSize;
     double x_offset, y_offset;
 };

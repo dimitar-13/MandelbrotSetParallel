@@ -1,0 +1,151 @@
+Synchronous results
+<iterationCount>31890157</iterationCount><generation time>964 ms<generation time>
+Running with 2 threads.
+Static Parallel results
+<threadID>0</threadID><IterationCount>22500000</IterationCount>
+<threadID>1</threadID><IterationCount>9390157</IterationCount>
+<generation time>616 ms<generation time>
+Dynamic Parallel results
+<threadID>0</threadID><IterationCount>15852651</IterationCount>
+<threadID>1</threadID><IterationCount>16037506</IterationCount>
+<generation time>414 ms<generation time>
+Running with 4 threads.
+Static Parallel results
+<threadID>0</threadID><IterationCount>11250000</IterationCount>
+<threadID>1</threadID><IterationCount>11250000</IterationCount>
+<threadID>2</threadID><IterationCount>8687132</IterationCount>
+<threadID>3</threadID><IterationCount>703025</IterationCount>
+<generation time>301 ms<generation time>
+Dynamic Parallel results
+<threadID>0</threadID><IterationCount>7941709</IterationCount>
+<threadID>1</threadID><IterationCount>8133924</IterationCount>
+<threadID>2</threadID><IterationCount>7987963</IterationCount>
+<threadID>3</threadID><IterationCount>7826561</IterationCount>
+<generation time>228 ms<generation time>
+Running with 8 threads.
+Static Parallel results
+<threadID>0</threadID><IterationCount>5700000</IterationCount>
+<threadID>1</threadID><IterationCount>5700000</IterationCount>
+<threadID>2</threadID><IterationCount>5700000</IterationCount>
+<threadID>3</threadID><IterationCount>5699168</IterationCount>
+<threadID>4</threadID><IterationCount>5139248</IterationCount>
+<threadID>5</threadID><IterationCount>3291930</IterationCount>
+<threadID>6</threadID><IterationCount>579842</IterationCount>
+<threadID>7</threadID><IterationCount>79969</IterationCount>
+<generation time>251 ms<generation time>
+Dynamic Parallel results
+<threadID>0</threadID><IterationCount>4086884</IterationCount>
+<threadID>1</threadID><IterationCount>3912934</IterationCount>
+<threadID>2</threadID><IterationCount>4086539</IterationCount>
+<threadID>3</threadID><IterationCount>3969600</IterationCount>
+<threadID>4</threadID><IterationCount>3860177</IterationCount>
+<threadID>5</threadID><IterationCount>4045551</IterationCount>
+<threadID>6</threadID><IterationCount>4031462</IterationCount>
+<threadID>7</threadID><IterationCount>3897010</IterationCount>
+<generation time>178 ms<generation time>
+Running with 16 threads.
+Static Parallel results
+<threadID>0</threadID><IterationCount>2850000</IterationCount>
+<threadID>1</threadID><IterationCount>2850000</IterationCount>
+<threadID>2</threadID><IterationCount>2850000</IterationCount>
+<threadID>3</threadID><IterationCount>2850000</IterationCount>
+<threadID>4</threadID><IterationCount>2850000</IterationCount>
+<threadID>5</threadID><IterationCount>2850000</IterationCount>
+<threadID>6</threadID><IterationCount>2850000</IterationCount>
+<threadID>7</threadID><IterationCount>2849168</IterationCount>
+<threadID>8</threadID><IterationCount>2776492</IterationCount>
+<threadID>9</threadID><IterationCount>2479101</IterationCount>
+<threadID>10</threadID><IterationCount>1990280</IterationCount>
+<threadID>11</threadID><IterationCount>1267619</IterationCount>
+<threadID>12</threadID><IterationCount>424102</IterationCount>
+<threadID>13</threadID><IterationCount>76719</IterationCount>
+<threadID>14</threadID><IterationCount>47184</IterationCount>
+<threadID>15</threadID><IterationCount>29492</IterationCount>
+<generation time>155 ms<generation time>
+Dynamic Parallel results
+<threadID>0</threadID><IterationCount>1769640</IterationCount>
+<threadID>1</threadID><IterationCount>2377454</IterationCount>
+<threadID>2</threadID><IterationCount>1510485</IterationCount>
+<threadID>3</threadID><IterationCount>1601655</IterationCount>
+<threadID>4</threadID><IterationCount>1712961</IterationCount>
+<threadID>5</threadID><IterationCount>2389847</IterationCount>
+<threadID>6</threadID><IterationCount>2446366</IterationCount>
+<threadID>7</threadID><IterationCount>1905156</IterationCount>
+<threadID>8</threadID><IterationCount>2430696</IterationCount>
+<threadID>9</threadID><IterationCount>1910217</IterationCount>
+<threadID>10</threadID><IterationCount>1728208</IterationCount>
+<threadID>11</threadID><IterationCount>1891015</IterationCount>
+<threadID>12</threadID><IterationCount>1813781</IterationCount>
+<threadID>13</threadID><IterationCount>1723713</IterationCount>
+<threadID>14</threadID><IterationCount>2462110</IterationCount>
+<threadID>15</threadID><IterationCount>2216853</IterationCount>
+<generation time>112 ms<generation time>
+Running with 32 threads.
+Static Parallel results
+<threadID>0</threadID><IterationCount>1500000</IterationCount>
+<threadID>1</threadID><IterationCount>1500000</IterationCount>
+<threadID>2</threadID><IterationCount>1500000</IterationCount>
+<threadID>3</threadID><IterationCount>1500000</IterationCount>
+<threadID>4</threadID><IterationCount>1500000</IterationCount>
+<threadID>5</threadID><IterationCount>1500000</IterationCount>
+<threadID>6</threadID><IterationCount>1500000</IterationCount>
+<threadID>7</threadID><IterationCount>1500000</IterationCount>
+<threadID>8</threadID><IterationCount>1500000</IterationCount>
+<threadID>9</threadID><IterationCount>1500000</IterationCount>
+<threadID>10</threadID><IterationCount>1500000</IterationCount>
+<threadID>11</threadID><IterationCount>1500000</IterationCount>
+<threadID>12</threadID><IterationCount>1350000</IterationCount>
+<threadID>13</threadID><IterationCount>1350000</IterationCount>
+<threadID>14</threadID><IterationCount>1350000</IterationCount>
+<threadID>15</threadID><IterationCount>1346178</IterationCount>
+<threadID>16</threadID><IterationCount>1324485</IterationCount>
+<threadID>17</threadID><IterationCount>1273757</IterationCount>
+<threadID>18</threadID><IterationCount>1197863</IterationCount>
+<threadID>19</threadID><IterationCount>1092765</IterationCount>
+<threadID>20</threadID><IterationCount>994769</IterationCount>
+<threadID>21</threadID><IterationCount>850625</IterationCount>
+<threadID>22</threadID><IterationCount>690341</IterationCount>
+<threadID>23</threadID><IterationCount>491877</IterationCount>
+<threadID>24</threadID><IterationCount>280009</IterationCount>
+<threadID>25</threadID><IterationCount>144093</IterationCount>
+<threadID>26</threadID><IterationCount>44424</IterationCount>
+<threadID>27</threadID><IterationCount>32295</IterationCount>
+<threadID>28</threadID><IterationCount>28210</IterationCount>
+<threadID>29</threadID><IterationCount>18974</IterationCount>
+<threadID>30</threadID><IterationCount>15264</IterationCount>
+<threadID>31</threadID><IterationCount>14228</IterationCount>
+<generation time>157 ms<generation time>
+Dynamic Parallel results
+<threadID>0</threadID><IterationCount>750000</IterationCount>
+<threadID>1</threadID><IterationCount>708070</IterationCount>
+<threadID>2</threadID><IterationCount>860900</IterationCount>
+<threadID>3</threadID><IterationCount>821662</IterationCount>
+<threadID>4</threadID><IterationCount>947304</IterationCount>
+<threadID>5</threadID><IterationCount>1125777</IterationCount>
+<threadID>6</threadID><IterationCount>1488733</IterationCount>
+<threadID>7</threadID><IterationCount>1484535</IterationCount>
+<threadID>8</threadID><IterationCount>802151</IterationCount>
+<threadID>9</threadID><IterationCount>762987</IterationCount>
+<threadID>10</threadID><IterationCount>783062</IterationCount>
+<threadID>11</threadID><IterationCount>752349</IterationCount>
+<threadID>12</threadID><IterationCount>747917</IterationCount>
+<threadID>13</threadID><IterationCount>1311272</IterationCount>
+<threadID>14</threadID><IterationCount>644149</IterationCount>
+<threadID>15</threadID><IterationCount>1470469</IterationCount>
+<threadID>16</threadID><IterationCount>1585906</IterationCount>
+<threadID>17</threadID><IterationCount>702144</IterationCount>
+<threadID>18</threadID><IterationCount>747425</IterationCount>
+<threadID>19</threadID><IterationCount>563679</IterationCount>
+<threadID>20</threadID><IterationCount>896083</IterationCount>
+<threadID>21</threadID><IterationCount>1432577</IterationCount>
+<threadID>22</threadID><IterationCount>1223309</IterationCount>
+<threadID>23</threadID><IterationCount>1504373</IterationCount>
+<threadID>24</threadID><IterationCount>1053037</IterationCount>
+<threadID>25</threadID><IterationCount>988748</IterationCount>
+<threadID>26</threadID><IterationCount>1055326</IterationCount>
+<threadID>27</threadID><IterationCount>980797</IterationCount>
+<threadID>28</threadID><IterationCount>779445</IterationCount>
+<threadID>29</threadID><IterationCount>980661</IterationCount>
+<threadID>30</threadID><IterationCount>681391</IterationCount>
+<threadID>31</threadID><IterationCount>1253919</IterationCount>
+<generation time>112 ms<generation time>

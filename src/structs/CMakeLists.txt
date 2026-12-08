@@ -1,8 +1,9 @@
 ﻿
 set(HEADERS
+ComplexRegion
 ImaginaryNumber
-Interval
 Size2D.h
+Timer.h
 )
 
 set(SOURCES
